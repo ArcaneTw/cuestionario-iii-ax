@@ -13,8 +13,8 @@
 
 | # | Nombres | Apellidos |
 |---|---------|-----------|
-| 1 | | |
-| 2 | | |
+| 1 | José Miguel | Aristizábal |
+| 2 | Sofía | Betancur |
 | 3 | | |
 | 4 | | |
 
